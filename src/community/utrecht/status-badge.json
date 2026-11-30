@@ -1,0 +1,33 @@
+{
+  "utrecht": {
+    "status-badge": {
+      "padding-block": {"value": "3px"},
+      "padding-inline": {"value": "5px"},
+      "border-radius": {"value": "3px"},
+      "font-weight": {"value": "400"},
+      "font-size": {"value": "14px"},
+      "font-style": {"value": "normal"},
+      "line-height": {"value": "130%"},
+      "neutral": {
+        "background-color": {"value": "{oip.color.info-light}"},
+        "border-color": {"value": "{oip.color.info-light}"},
+        "color": {"value": "{oip.color.info}"}
+      },
+      "warning": {
+        "background-color": {"value": "{oip.color.warning-lightest}"},
+        "border-color": {"value": "{oip.color.warning-lightest}"},
+        "color": {"value": "{oip.color.warning}"}
+      },
+      "danger": {
+        "background-color": {"value": "{oip.color.error-lighter}"},
+        "border-color": {"value": "{oip.color.error-lighter}"},
+        "color": {"value": "{oip.color.error-darker}"}
+      },
+      "success": {
+        "background-color": {"value": "{oip.color.success-light}"},
+        "border-color": {"value": "{oip.color.success-light}"},
+        "color": {"value": "{oip.color.success}"}
+      }
+    }
+  }
+}
