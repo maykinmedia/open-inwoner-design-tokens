@@ -13,10 +13,10 @@
       "line-height": {"value": "initial"},
       "min-block-size": {"value": "36px"},
       "max-inline-size": {"value": "500px"},
-      "padding-block-end": {"value": "0"},
-      "padding-block-start": {"value": "0"},
-      "padding-inline-end": {"value": "0"},
-      "padding-inline-start": {"value": "0"}
+      "padding-block-end": {"value": "12px"},
+      "padding-block-start": {"value": "12px"},
+      "padding-inline-end": {"value": "12px"},
+      "padding-inline-start": {"value": "12px"}
     }
   }
 }
