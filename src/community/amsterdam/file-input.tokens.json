@@ -1,0 +1,41 @@
+{
+  "ams": {
+    "file-input": {
+      "background-color": {"value": "{oip.color.bg}"},
+      "border-color": {"value": "{oip.color.fg-lighter}"},
+      "border-radius": {"value": "0"},
+      "border-style": {"value": "dashed"},
+      "border-width": {"value": "1px"},
+      "color": {"value": "#000000"},
+      "cursor": {"value": "pointer"},
+      "font-family": {"value": "{oip.typography.sans-serif.font-family}"},
+      "font-size": {"value": "{oip.text.font-size}"},
+      "font-weight": {"value": "400"},
+      "line-height": {"value": "24px"},
+      "outline-offset": {"value": "0"},
+      "padding-block": {"value": "{oip.spacing.large}"},
+      "padding-inline": {"value": "{oip.spacing.large}"},
+      "disabled": {
+        "color": {"value": "{oip.color.fg-lighter}"},
+        "cursor": {"value": "not-allowed"}
+      },
+      "file-selector-button": {
+        "background-color": {"value": "{oip.color.bg}"},
+        "border-color": {"value": "currentColor"},
+        "border-style": {"value": "solid"},
+        "border-width": {"value": "1px"},
+        "color": {"value": "{oip.color.primary}"},
+        "cursor": {"value": "pointer"},
+        "line-height": {"value": "24px"},
+        "margin-inline-end": {"value": "{oip.spacing.large}"},
+        "padding-block": {"value": "12px"},
+        "padding-inline": {"value": "{oip.spacing.large}"},
+        "disabled": {
+          "background-color": {"value": "{oip.color.bg}"},
+          "color": {"value": "{oip.color.fg-lighter}"},
+          "cursor": {"value": "not-allowed"}
+        }
+      }
+    }
+  }
+}
