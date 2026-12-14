@@ -69,7 +69,7 @@
           "color": {"value": "{oip.color.success}"},
           "active": {
             "background-color": {"value": "{oip.color.success}"},
-            "border-color":{"value": "{oip.color.success}"},
+            "border-color": {"value": "{oip.color.success}"},
             "color": {"value": "{oip.color.success-lighter}"}
           },
           "hover": {
