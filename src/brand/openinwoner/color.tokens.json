@@ -128,6 +128,10 @@
         "value": "#ffdcad",
         "comment": "The light orange background color for warning states and/or messages."
       },
+      "warning-lightest": {
+        "value": "#ffeddf",
+        "comment": "The lightest orange background color for warning states and/or messages."
+      },
       "danger": {
         "value": "#5c000f",
         "comment": "The dark red text color for error/critical states and/or messages."
@@ -151,6 +155,14 @@
       "danger-lightest": {
         "value": "hsl(var(--oip-color-danger-h), var(--oip-color-danger-s), calc(var(--oip-color-danger-l) + 57%))",
         "comment": "Lightest version of danger color"
+      },
+      "error-darker": {
+        "value": "#5c000f",
+        "comment": "Darker version of error color"
+      },
+      "error-lighter": {
+        "value": "#ffdbe1",
+        "comment": "Lighter version of error color"
       },
       "bg": {
         "value": "#ffffff",
