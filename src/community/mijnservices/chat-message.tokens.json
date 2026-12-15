@@ -2,60 +2,48 @@
   "mijn": {
     "chat-message": {
       "body": {
-        "background-color": {"value": "{oip.color.gray-lightest}"},
-        "border-color": {"value": "transparent"},
-        "border-radius": {"value": "0"},
-        "border-style": {"value": "solid"},
-        "border-width": {"value": "0"},
-        "color": {"value": "{oip.color.fg}"},
-        "padding-block-end": {"value": "{oip.spacing.large}"},
-        "padding-block-start": {"value": "{oip.spacing.large}"},
-        "padding-inline-end": {"value": "{oip.spacing.extraLarge}"},
-        "padding-inline-start": {"value": "{oip.spacing.extraLarge}"}
+        "background-color": {"$value": "{oip.color.gray-lightest}"},
+        "border-color": {"$value": "transparent"},
+        "border-radius": {"$value": "0"},
+        "border-width": {"$value": "0"},
+        "color": {"$value": "{oip.color.fg}"},
+        "padding-block": {"$value": "{oip.spacing.large}"},
+        "padding-inline": {"$value": "{oip.spacing.extraLarge}"}
       },
-      "gap": {},
-      "max-inline-size": {},
+      "font-family": {"$value": "{oip.typography.sans-serif.font-family}"},
+      "font-size": {"$value": "{oip.text.font-size}"},
+      "gap": {"$value": "{oip.spacing.medium}"},
+      "line-height": {"$value": "1.5"},
+      "max-inline-size": {"$value": "50%"},
       "resident": {
         "body": {
           "background-color": {}
         }
       },
-      "author": {
-        "font-family": {},
-        "font-size": {},
-        "line-height": {}
-      },
       "text": {
-        "margin-block-start": {}
-      },
-      "footer": {
-        "font-family": {},
-        "font-size": {},
-        "line-height": {}
+        "margin-block-start": {"$value": "1.5em"}
       }
     },
     "chat-message-attachment": {
-      "margin-block-start": {},
-      "background-color": {},
-      "border-radius": {},
-      "color": {"value": "{oip.color.fg}"},
-      "font-family": {"value": "{oip.typography.sans-serif.font-family}"},
-      "font-size": {},
-      "gap": {},
-      "line-height": {},
-      "padding-block-end": {},
-      "padding-block-start": {},
-      "padding-inline-end": {},
-      "padding-inline-start": {},
+      "margin-block-start": {"$value": "12px"},
+      "background-color": {"$value": "{oip.color.info-light}"},
+      "border-radius": {"$value": "4px"},
+      "color": {"$value": "{oip.color.fg}"},
+      "font-size": {"$value": "{oip.text.small.font-size}"},
+      "gap": {"$value": "{oip.spacing.medium}"},
+      "line-height": {"$value": "1.5"},
+      "padding-block": {"$value": "{oip.spacing.small}"},
+      "padding-inline-end": {"$value": "{oip.spacing.medium}"},
+      "padding-inline-start": {"$value": "{oip.spacing.small}"},
       "focus": {
         "outline-color": {},
-        "outline-width": {}
+        "outline-width": {"$value": "2px"}
       },
       "image": {
-        "size": {},
-        "border-radius": {},
+        "size": {"$value": "35px"},
+        "border-radius": {"$value": "2px"},
         "placeholder": {
-          "background-color": {}
+          "background-color": {"$value": "{oip.color.gray-lighter}"}
         }
       }
     }

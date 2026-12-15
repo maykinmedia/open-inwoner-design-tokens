@@ -89,6 +89,17 @@ Import the CSS in your own CSS files by using our theme class in your Master HTM
 }
 ```
 
+## Contributing
+
+When adding new tokens/components, please only use branch-names and commit names like 'feat', 'fix', and 'chore'.
+
+When creating an issue and/or creating a PR: only use a hashtag in the issue numer and commits if they refer to anything inside this Open Inwoner Design Tokens repository itself.
+Do not use a hashtag when referring to external repositories because they will refer to the wrong internal issue-numbers here.
+
+For example: do create a commit like "feat: [1234] add button tokens"
+
+And _not_ "feat: [#1234] add button tokens" - since the hashtagged #1234 issue does not exist yet here, but will exist in future, meaning past commits and blames will become wrongly linked.
+
 ## Developing and using tokens
 
 In case you do not just wish to consume, but add completely new tokens or adjust their values, we recommend installing the package locally and using npm workspaces or `npm link` for the least-friction experience. You can include the package as a git-submodule and leverage npm workspaces with instructions in the downstream projects.
@@ -121,7 +132,7 @@ tokens. E.g. if you have two tokens definition files like:
   "oip": {
     "color": {
       "fg": {
-        "value": "#000000"
+        "$value": "#000000"
       }
     }
   }
@@ -134,7 +145,7 @@ tokens. E.g. if you have two tokens definition files like:
     "color": {
       "fg": {
         "muted": {
-          "value": "#000000"
+          "$value": "#000000"
         }
       }
     }
@@ -161,7 +172,7 @@ e.g.:
   "oip": {
     "color": {
       "fg-muted": {
-        "value": "#000000"
+        "$value": "#000000"
       }
     }
   }
