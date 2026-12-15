@@ -1,0 +1,207 @@
+{
+  "nl": {
+    "button": {
+      "border-radius": {"value": "3px"},
+      "column-gap": {"value": "{oip.spacing.medium}"},
+      "font-family": {"value": "{oip.typography.sans-serif.font-family}"},
+      "min-block-size": {"value": "0"},
+      "min-inline-size": {"value": "0"},
+      "padding-block-end": {"value": "{oip.spacing.medium}"},
+      "padding-block-start": {"value": "{oip.spacing.medium}"},
+      "padding-inline-end": {"value": "{oip.spacing.large}"},
+      "padding-inline-start": {"value": "{oip.spacing.large}"},
+      "icon-only": {
+        "padding-block-end": {"value": "{oip.spacing.medium}"},
+        "padding-block-start": {"value": "{oip.spacing.medium}"},
+        "padding-inline-end": {"value": "{oip.spacing.large}"},
+        "padding-inline-start": {"value": "{oip.spacing.large}"}
+      },
+      "default": {
+        "background-color": {"value": "transparent"},
+        "border-color": {"value": "transparent"},
+        "border-width": {"value": "1px"},
+        "color": {"value": "{oip.color.secondary}"},
+        "font-size": {"value": "{oip.text.font-size}"},
+        "font-weight": {"value": "700"},
+        "line-height": {"value": "{oip.text.line-height}"},
+        "active": {
+          "background-color": {"value": "transparent"},
+          "border-color": {"value": "transparent"},
+          "color": {"value": "{oip.color.secondary}"}
+        },
+        "disabled": {
+          "background-color": {"value": "{oip.color.gray}"},
+          "border-color": {"value": "{oip.color.gray}"},
+          "color": {"value": "#ffffff"}
+        },
+        "hover": {
+          "background-color": {"value": "transparent"},
+          "border-color": {"value": "transparent"},
+          "color": {"value": "{oip.color.secondary}"}
+        }
+      },
+      "primary": {
+        "background-color": {"value": "{oip.color.primary}"},
+        "border-color": {"value": "{oip.color.primary}"},
+        "border-width": {"value": "1px"},
+        "color": {"value": "#ffffff"},
+        "font-size": {"value": "{oip.text.font-size}"},
+        "font-weight": {"value": "700"},
+        "line-height": {"value": "{oip.text.line-height}"},
+        "active": {
+          "background-color": {"value": "{oip.color.primary-darker}"},
+          "border-color": {"value": "{oip.color.primary-darker}"},
+          "color": {"value": "#ffffff"}
+        },
+        "disabled": {
+          "background-color": {"value": "{oip.color.gray}"},
+          "border-color": {"value": "{oip.color.gray}"},
+          "color": {"value": "#ffffff"}
+        },
+        "hover": {
+          "background-color": {"value": "{oip.color.primary-darker}"},
+          "border-color": {"value": "{oip.color.primary-darker}"},
+          "color": {"value": "#ffffff"}
+        },
+        "positive": {
+          "background-color": {"value": "{oip.color.success-lighter}"},
+          "border-color": {"value": "{oip.color.success-lighter}"},
+          "color": {"value": "{oip.color.success}"},
+          "active": {
+            "background-color": {"value": "{oip.color.success}"},
+            "border-color": {"value": "{oip.color.success}"},
+            "color": {"value": "{oip.color.success-lighter}"}
+          },
+          "hover": {
+            "background-color": {"value": "{oip.color.success}"},
+            "border-color": {"value": "{oip.color.success}"},
+            "color": {"value": "{oip.color.success-lighter}"}
+          }
+        },
+        "negative": {
+          "background-color": {"value": "{oip.color.danger-lightest}"},
+          "border-color": {"value": "{oip.color.danger-lightest}"},
+          "color": {"value": "{oip.color.danger}"},
+          "active": {
+            "background-color": {"value": "{oip.color.danger}"},
+            "border-color": {"value": "{oip.color.danger}"},
+            "color": {"value": "{oip.color.danger-lightest}"}
+          },
+          "hover": {
+            "background-color": {"value": "{oip.color.danger}"},
+            "border-color": {"value": "{oip.color.danger}"},
+            "color": {"value": "{oip.color.danger-lightest}"}
+          }
+        }
+      },
+      "secondary": {
+        "background-color": {"value": "{oip.color.secondary}"},
+        "border-color": {"value": "{oip.color.secondary}"},
+        "border-width": {"value": "1px"},
+        "color": {"value": "#ffffff"},
+        "font-size": {"value": "{oip.text.font-size}"},
+        "font-weight": {"value": "700"},
+        "line-height": {"value": "{oip.text.line-height}"},
+        "active": {
+          "background-color": {"value": "{oip.color.secondary-darker}"},
+          "border-color": {"value": "{oip.color.secondary-darker}"},
+          "color": {"value": "#ffffff"}
+        },
+        "disabled": {
+          "background-color": {"value": "{oip.color.gray}"},
+          "border-color": {"value": "{oip.color.gray}"},
+          "color": {"value": "#ffffff"}
+        },
+        "hover": {
+          "background-color": {"value": "{oip.color.secondary-darker}"},
+          "border-color": {"value": "{oip.color.secondary-darker}"},
+          "color": {"value": "#ffffff"}
+        },
+        "positive": {
+          "background-color": {"value": "{oip.color.success-lighter}"},
+          "border-color": {"value": "{oip.color.success-lighter}"},
+          "color": {"value": "{oip.color.success}"},
+          "active": {
+            "background-color": {"value": "{oip.color.success}"},
+            "border-color": {"value": "{oip.color.success}"},
+            "color": {"value": "{oip.color.success-lighter}"}
+          },
+          "hover": {
+            "background-color": {"value": "{oip.color.success}"},
+            "border-color": {"value": "{oip.color.success}"},
+            "color": {"value": "{oip.color.success-lighter}"}
+          }
+        },
+        "negative": {
+          "background-color": {"value": "{oip.color.danger-lightest}"},
+          "border-color": {"value": "{oip.color.danger-lightest}"},
+          "color": {"value": "{oip.color.danger}"},
+          "active": {
+            "background-color": {"value": "{oip.color.danger}"},
+            "border-color": {"value": "{oip.color.danger}"},
+            "color": {"value": "{oip.color.danger-lightest}"}
+          },
+          "hover": {
+            "background-color": {"value": "{oip.color.danger}"},
+            "border-color": {"value": "{oip.color.danger}"},
+            "color": {"value": "{oip.color.danger-lightest}"}
+          }
+        }
+      },
+      "subtle": {
+        "background-color": {"value": "transparent"},
+        "border-color": {"value": "transparent"},
+        "border-width": {"value": "1px"},
+        "color": {"value": "{oip.color.primary}"},
+        "font-size": {"value": "{oip.text.font-size}"},
+        "font-weight": {"value": "700"},
+        "line-height": {"value": "{oip.text.line-height}"},
+        "active": {
+          "background-color": {"value": "transparent"},
+          "border-color": {"value": "transparent"},
+          "color": {"value": "{oip.color.primary}"}
+        },
+        "disabled": {
+          "background-color": {"value": "transparent"},
+          "border-color": {"value": "transparent"},
+          "color": {"value": "{oip.color.gray}"}
+        },
+        "hover": {
+          "background-color": {"value": "transparent"},
+          "border-color": {"value": "transparent"},
+          "color": {"value": "{oip.color.primary}"}
+        },
+        "positive": {
+          "background-color": {"value": "transparent"},
+          "border-color": {"value": "transparent"},
+          "color": {"value": "{oip.color.success}"},
+          "active": {
+            "background-color": {"value": "transparent"},
+            "border-color": {"value": "transparent"},
+            "color": {"value": "{oip.color.success}"}
+          },
+          "hover": {
+            "background-color": {"value": "transparent"},
+            "border-color": {"value": "transparent"},
+            "color": {"value": "{oip.color.success}"}
+          }
+        },
+        "negative": {
+          "background-color": {"value": "transparent"},
+          "border-color": {"value": "transparent"},
+          "color": {"value": "{oip.color.danger}"},
+          "active": {
+            "background-color": {"value": "transparent"},
+            "border-color": {"value": "transparent"},
+            "color": {"value": "{oip.color.danger}"}
+          },
+          "hover": {
+            "background-color": {"value": "transparent"},
+            "border-color": {"value": "transparent"},
+            "color": {"value": "{oip.color.danger}"}
+          }
+        }
+      }
+    }
+  }
+}
