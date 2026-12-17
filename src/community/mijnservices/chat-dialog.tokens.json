@@ -1,0 +1,85 @@
+{
+  "mijn": {
+    "chat-dialog": {
+      "background-color": {"$value": "{oip.color.gray-lightest}"},
+      "border-color": {"$value": "{oip.color.border}"},
+      "border-radius": {"$value": "8px"},
+      "border-width": {"$value": "1px"},
+      "color": {"$value": "{oip.color.fg}"},
+      "font-family": {"$value": "{oip.typography.sans-serif.font-family}"},
+      "font-size": {"$value": "{oip.text.font-size}"},
+      "line-height": {"$value": "1.5"},
+      "header": {
+        "background-color": {"$value": "{oip.color.bg}"},
+        "column-gap": {"$value": "20px"},
+        "padding-block": {"$value": "20px"},
+        "padding-inline": {"$value": "20px"},
+        "row-gap": {"$value": "{oip.spacing.medium}"}
+      },
+      "title": {
+        "margin-block-end": {"$value": "12px"}
+      },
+      "body": {
+        "max-block-size": {"$value": "70vh"},
+        "padding-block": {"$value": "20px"},
+        "padding-inline": {"$value": "20px"}
+      },
+      "focus": {
+        "outline-color": {},
+        "outline-width": {"$value": "2px"}
+      },
+      "list": {
+        "gap": {"$value": "{oip.spacing.extraLarge}"}
+      },
+      "divider": {
+        "gap": {"$value": "12px"},
+        "margin-block-end": {"$value": "{oip.spacing.extraLarge}"},
+        "margin-block-start": {"$value": "0"},
+        "margin-inline": {"$value": "{oip.spacing.extraLarge}"},
+        "border-color": {"$value": "{oip.color.info}"},
+        "border-width": {"$value": "4px"}
+      },
+      "divider-label": {
+        "background-color": {"$value": "{oip.color.info-light}"},
+        "border-radius": {"$value": "4px"},
+        "color": {"$value": "{oip.color.fg}"},
+        "font-weight": {"$value": "700"},
+        "padding-block": {"$value": "0"},
+        "padding-inline": {"$value": "{oip.spacing.small}"}
+      },
+      "form": {
+        "padding-block": {"$value": "20px"},
+        "padding-inline": {"$value": "20px"}
+      }
+    },
+    "chat-message-form": {
+      "error": {
+        "margin-block-end": {"$value": "{oip.spacing.medium}"}
+      },
+      "field": {
+        "background-color": {"$value": "{oip.color.bg}"},
+        "border-color": {"$value": "{oip.color.border}"},
+        "border-radius": {"$value": "8px"},
+        "border-width": {"$value": "1px"},
+        "gap": {"$value": "12px"},
+        "padding-block": {"$value": "20px"},
+        "padding-inline": {"$value": "20px"}
+      },
+      "textarea": {
+        "min-block-size": {"$value": "3em"},
+        "placeholder": {
+          "color": {"$value": "{oip.color.fg}"}
+        }
+      },
+      "preview": {
+        "margin-block-start": {"$value": "{oip.spacing.medium}"}
+      },
+      "actions": {
+        "gap": {"$value": "{oip.spacing.medium}"}
+      },
+      "icon": {
+        "size": {"$value": "24px"}
+      }
+    }
+  }
+}

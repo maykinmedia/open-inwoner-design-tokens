@@ -1,0 +1,51 @@
+{
+  "mijn": {
+    "chat-message": {
+      "body": {
+        "background-color": {"$value": "{oip.color.gray-lightest}"},
+        "border-color": {"$value": "transparent"},
+        "border-radius": {"$value": "0"},
+        "border-width": {"$value": "0"},
+        "color": {"$value": "{oip.color.fg}"},
+        "padding-block": {"$value": "{oip.spacing.large}"},
+        "padding-inline": {"$value": "{oip.spacing.extraLarge}"}
+      },
+      "font-family": {"$value": "{oip.typography.sans-serif.font-family}"},
+      "font-size": {"$value": "{oip.text.font-size}"},
+      "gap": {"$value": "{oip.spacing.medium}"},
+      "line-height": {"$value": "1.5"},
+      "max-inline-size": {"$value": "50%"},
+      "resident": {
+        "body": {
+          "background-color": {}
+        }
+      },
+      "text": {
+        "margin-block-start": {"$value": "1.5em"}
+      }
+    },
+    "chat-message-attachment": {
+      "margin-block-start": {"$value": "12px"},
+      "background-color": {"$value": "{oip.color.info-light}"},
+      "border-radius": {"$value": "4px"},
+      "color": {"$value": "{oip.color.fg}"},
+      "font-size": {"$value": "{oip.text.small.font-size}"},
+      "gap": {"$value": "{oip.spacing.medium}"},
+      "line-height": {"$value": "1.5"},
+      "padding-block": {"$value": "{oip.spacing.small}"},
+      "padding-inline-end": {"$value": "{oip.spacing.medium}"},
+      "padding-inline-start": {"$value": "{oip.spacing.small}"},
+      "focus": {
+        "outline-color": {},
+        "outline-width": {"$value": "2px"}
+      },
+      "image": {
+        "size": {"$value": "35px"},
+        "border-radius": {"$value": "2px"},
+        "placeholder": {
+          "background-color": {"$value": "{oip.color.gray-lighter}"}
+        }
+      }
+    }
+  }
+}
