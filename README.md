@@ -7,7 +7,7 @@ backend project.
 
 For any component that OIP has that corresponds with a community component, we use the community
 classes. But for any component that OIP has that does not have an NLDS equivalent, we use our own
-OIP brand tokens. We also set OIP (brand/component) tokens in case we have certain values that are
+OIP prefix tokens. We also set OIP (brand/component) tokens in case we have certain values that are
 used repeatedly, like for example `border-radius`.
 
 Long term goal is to make it possible for different municipalities to make their own design-tokens
@@ -20,21 +20,36 @@ The design tokens are specified in JSON files, which are picked up and merged us
 include various build targets, such as CSS variables files, SASS vars... to be consumed in downstream projects.
 
 The draft [Design Token Format](https://design-tokens.github.io/community-group/format/) drives the structure of these design tokens.
+We use the updated W3C DTCG format; all properties defined by this format are prefixed with the dollar sign (`$`).
+This convention will also be used for any new properties introduced by future versions of this spec (where `$value` is a reserved word).
 
 **Using tokens**
 
 If you are only _consuming_ the design tokens, the easiest integration path is adding the
 NPM-package in your own project.
 
-## Develop new tokens
+## Contributing
 
-When adding new tokens, this package will need to be updated, so consumers can install the new update.
+When adding new tokens/components, please only use branch-names and commit names like 'feat', 'fix', and 'chore'.
+
+When creating an issue and/or creating a PR: only use a hashtag in the issue numer and commits if they refer to anything inside this Open Inwoner Design Tokens repository itself.
+Do not use a hashtag when referring to external repositories because they will refer to the wrong internal issue-numbers here.
+
+For example: do create a commit like "feat: [1234] add button tokens"
+
+And _not_ "feat: [#1234] add button tokens" - since the hashtagged #1234 issue does not exist yet here, but will exist in future, meaning past commits and blames will become wrongly linked.
+
+## Adding new styles = new tokens
+
+When adding new tokens and their token values, this package will need to be updated, so consumers can install the new update.
 
 Change the version number in `package.json` and run `npm install` to generate the new lockfile, then push for a new pull request.
 
 After merging: only push a git "tag" with the exact same name as the version number. So a format like `0.1.23` is accepted, a format like `v0.1.23` is not.
 
 When the git "tag" is pushed, the new version will automatically be published on npmjs (authorization is done with trusted publishing).
+
+Note about versions: we mostly only use a minor update when adding new tokens, so 1.11.1 would jump to 1.12.0. The last version space is only used for bug fixes, so if version 1.2.0 has a bug fix, you must use 1.2.1 for the new version.
 
 ## Add this package to your project
 
