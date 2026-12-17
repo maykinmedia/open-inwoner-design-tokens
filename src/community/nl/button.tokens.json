@@ -64,18 +64,18 @@
           "color": {"value": "#ffffff"}
         },
         "positive": {
-          "background-color": {"value": "{oip.color.success-lighter}"},
-          "border-color": {"value": "{oip.color.success-lighter}"},
+          "background-color": {"value": "{oip.color.success-light}"},
+          "border-color": {"value": "{oip.color.success-light}"},
           "color": {"value": "{oip.color.success}"},
           "active": {
             "background-color": {"value": "{oip.color.success}"},
             "border-color": {"value": "{oip.color.success}"},
-            "color": {"value": "{oip.color.success-lighter}"}
+            "color": {"value": "{oip.color.success-light}"}
           },
           "hover": {
             "background-color": {"value": "{oip.color.success}"},
             "border-color": {"value": "{oip.color.success}"},
-            "color": {"value": "{oip.color.success-lighter}"}
+            "color": {"value": "{oip.color.success-light}"}
           }
         },
         "negative": {
@@ -118,18 +118,18 @@
           "color": {"value": "#ffffff"}
         },
         "positive": {
-          "background-color": {"value": "{oip.color.success-lighter}"},
-          "border-color": {"value": "{oip.color.success-lighter}"},
+          "background-color": {"value": "{oip.color.success-light}"},
+          "border-color": {"value": "{oip.color.success-light}"},
           "color": {"value": "{oip.color.success}"},
           "active": {
             "background-color": {"value": "{oip.color.success}"},
             "border-color": {"value": "{oip.color.success}"},
-            "color": {"value": "{oip.color.success-lighter}"}
+            "color": {"value": "{oip.color.success-light}"}
           },
           "hover": {
             "background-color": {"value": "{oip.color.success}"},
             "border-color": {"value": "{oip.color.success}"},
-            "color": {"value": "{oip.color.success-lighter}"}
+            "color": {"value": "{oip.color.success-light}"}
           }
         },
         "negative": {
