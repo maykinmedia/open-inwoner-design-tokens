@@ -1,0 +1,54 @@
+{
+  "utrecht": {
+    "textarea": {
+      "background-color": {"$value": "#ffffff"},
+      "border-block-end-width": {"$value": "1px"},
+      "border-bottom-width": {"$value": "1px"},
+      "border-color": {"$value": "#c4c4c4"},
+      "border-radius": {"$value": "3px"},
+      "border-width": {"$value": "1px"},
+      "color": {"$value": "#1b1b1b"},
+      "font-family": {"$value": "{oip.typography.sans-serif.font-family}"},
+      "font-size": {"$value": "{oip.text.font-size}"},
+      "font-weight": {"$value": "400"},
+      "line-height": {"$value": "{oip.text.line-height}"},
+      "max-inline-size": {"$value": "100%"},
+      "min-block-size": {},
+      "padding-block-end": {"$value": "12px"},
+      "padding-block-start": {"$value": "12px"},
+      "padding-inline-end": {"$value": "12px"},
+      "padding-inline-start": {"$value": "12px"},
+      "placeholder": {
+        "color": {"$value": "#636363"},
+        "font-style": {"$value": "normal"}
+      },
+      "disabled": {
+        "background-color": {"$value": "#f1f1f1"},
+        "border-color": {"$value": "#868686"},
+        "color": {"$value": "#636363"}
+      },
+      "focus": {
+        "background-color": {"$value": "#ffffff"},
+        "border-color": {"$value": "#0b0c0c"},
+        "color": {"$value": "#1b1b1b"}
+      },
+      "hover": {
+        "background-color": {"$value": "#ebebeb"},
+        "border-color": {"$value": " #7c7c7c"},
+        "color": {"$value": "#1b1b1b"}
+      },
+      "invalid": {
+        "background-color": {"$value": "#feeded"},
+        "border-color": {"$value": "#e0001a"},
+        "border-width": {"$value": "2px"},
+        "border-block-end-width": {"$value": "2px"},
+        "color": {"$value": "#1b1b1b"}
+      },
+      "read-only": {
+        "background-color": {"$value": "#f6f6f6"},
+        "border-color": {"$value": "transparent"},
+        "color": {"$value": "#1b1b1b"}
+      }
+    }
+  }
+}
