@@ -37,6 +37,11 @@
           "color": {"$value": "{oip.color.primary}"},
           "width": {"$value": "16px"}
         }
+      },
+      "content": {
+        "bold": {
+          "font-weight": {"$value": "700"}
+        }
       }
     }
   }
